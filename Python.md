@@ -56,11 +56,15 @@ Output: `>>> Howdy, my name is Will Boyle`
 Python features a massive collection of data types, data structures, and libraries. This is due to the fact that Python can be used for many different projects ranging from Web Development, to Statistical Analysis. Below is a list of a few Python data types.
 
 #### Numeric Data Types
-- int: integer data type. Represents whole numbers
-- float: floating point data type. Used for decimal numbers
-- complex: used to represent complex numbers
+- **int**: integer data type. Represents whole numbers
+- **float**: floating point data type. Used for decimal numbers
+- **complex**: used to represent complex numbers
 
+#### String Data Types
+- **str**: used to represent strings
 
+#### Sequence Types
+- **list**: similar to arrays found in other languages, but can store multiple different data types within it.
 
 ---
 
