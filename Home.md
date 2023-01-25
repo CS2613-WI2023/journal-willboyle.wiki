@@ -2,3 +2,4 @@
 ----
 ## [Python](https://github.com/CS2613-WI2023/journal-willboyle/wiki/Python)
 ## [JavaScript](https://github.com/CS2613-WI2023/journal-willboyle/wiki/JavaScript)
+## [Matlab/Octave](https://github.com/CS2613-WI2023/journal-willboyle/wiki/MatLab-Octave)
