@@ -1,3 +1,3 @@
 # Welcome to Will's Journal wiki!
 ----
-Hello
+[Python](https://github.com/CS2613-WI2023/journal-willboyle/wiki/Python)
