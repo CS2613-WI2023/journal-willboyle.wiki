@@ -2,7 +2,8 @@
 
 As Python was originally created with the design philosophy of emphasizing code readability, it provides users with a simple syntax. An example of this is the use of indentation (or "whitespace"), rather than curly braces, which are commonly used in other programming languages.
 
-`def myFunction():`
+`def myFunction():
+\t`
 
 ---
 
