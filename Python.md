@@ -53,6 +53,15 @@ Output: `>>> Howdy, my name is Will Boyle`
 
 ## Data Structures and Libraries
 
+Python features a massive collection of data types, data structures, and libraries. This is due to the fact that Python can be used for many different projects ranging from Web Development, to Statistical Analysis. Below is a list of a few Python data types.
+
+#### Numeric Data Types
+- int: integer data type. Represents whole numbers
+- float: floating point data type. Used for decimal numbers
+- complex: used to represent complex numbers
+
+
+
 ---
 
 ## Supported Paradigms
@@ -60,3 +69,9 @@ Output: `>>> Howdy, my name is Will Boyle`
 ---
 
 ## Under the Hood
+
+---
+
+### References
+
+[Python Data Types](https://www.digitalocean.com/community/tutorials/python-data-types)
