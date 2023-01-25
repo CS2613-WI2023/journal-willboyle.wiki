@@ -11,7 +11,7 @@ def myFunction():
     print('hello')
 ```
 
-Classes in python can also be written with very simple syntax:
+Classes in python can also be written with very simple syntax. Methods within a class use the same syntax as function declaration (using the "def" keyword). The constructor uses the "__init__" name, rather than the classes name, in contrast to a language such as Java. Note the use of the keyword "self" in the methods. This is used to access the variables within the class.
 
 ```
 class MyClass:
