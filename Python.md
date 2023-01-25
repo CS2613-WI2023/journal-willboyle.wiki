@@ -39,9 +39,17 @@ For example, the snippit of code below
 name = 'Will'
 print(f'Hello, my name is {name}')
 ```
-Would output
+Would output to:
 
 `>>> Hello, my name is Will`
+
+This also supports the use of multiple variables, as shown below
+```
+greeting = 'Howdy'
+name = 'Will Boyle'
+print(f'{greeting}, my name is {name}')
+```
+Output: `>>> Howdy, my name is Will Boyle`
 
 ---
 
