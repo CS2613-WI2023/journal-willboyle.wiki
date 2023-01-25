@@ -30,7 +30,16 @@ class MyClass:
           self.name = name
 ```
 
-To print 
+A useful feature that Python provides is the use of f-string literals. This functionality makes it easy to format strings with variables, eliminating the need for long, complex concatenations.
+
+For example, the snippit of code below
+```
+name = 'Will'
+print(f'Hello, my name is {name}')
+```
+Would output
+
+`>>> Hello, my name is Will`
 
 ---
 
