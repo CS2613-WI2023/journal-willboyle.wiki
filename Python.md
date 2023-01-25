@@ -76,13 +76,15 @@ Python features a massive collection of data types, data structures, and librari
 
 Python provides an excellent standard library, as well many powerful external libraries which can be used for a wide array of usecases.
 
--**Standard Library**: The Python build in library has many features such as data types, I/O, exceptions, functions, and classes. More on the standard library here: [Python Standard Library](https://docs.python.org/3/library/)
+- **Standard Library**: The Python build in library has many features such as data types, I/O, exceptions, functions, and classes. More on the standard library here: [Python Standard Library](https://docs.python.org/3/library/)
 - **Matplotlib**: A library used for data analyzing, and plotting numerical values on all sorts of graphs. Heavily used in data analysis and data science
 - **Pandas**: A library that provides many useful functions for data analysis and data science. Can put data into many different types of data structures and be used for analysis. Essential for data science and analysis
 - **Requests**: Used to send HTTP requests, add headers, and form data using Python code
 - **NumPy**: Has advanced math functions used for scientific computing
 - **BeautifulSoup**: Used to scrape data from XML and HTML files
 - **PyGame**: A simple game library that can be used to create small video games using Python
+
+A list of more Python libraries can be found [here](https://data-flair.training/blogs/python-libraries/)
 
 ---
 
