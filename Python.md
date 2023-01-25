@@ -63,15 +63,26 @@ Python features a massive collection of data types, data structures, and librari
 #### String Data Types
 - **str**: used to represent strings
 
-#### Sequence Types
-- **list**: similar to arrays found in other languages, but can store multiple different data types within it. Uses `[]` to surround data and `,` to seperate data within it.
-- **tuple**: similar to a list, but is immutable. This means that the data within the tuple cannot be changed once it's created. Uses `()` and `,`
-
-#### Mapping Types
-- **dict**: unordered sequence of data using the key-value pair form. Similar to maps and hash tables in other languages. Uses `{key1:value1, key2:value2}` form 
-
 #### Boolean types
 - **bool**: standard boolean type, just like in other languages. True and False must be capitalized
+
+#### Data Structures
+- **list**: similar to arrays found in other languages, but can store multiple different data types within it. Uses `[]` to surround data and `,` to seperate data within it.
+- **tuple**: similar to a list, but is immutable. This means that the data within the tuple cannot be changed once it's created. Uses `()` and `,`
+- **dict**: unordered sequence of data using the key-value pair form. Similar to maps and hash tables in other languages. Uses `{key1:value1, key2:value2}` form 
+- **set**: an unordered collection of unique objects. Set operations can be applied on Python sets (union, intersection, difference). Uses `{}` and `,`
+
+### Libraries
+
+Python provides an excellent standard library, as well many powerful external libraries which can be used for a wide array of usecases.
+
+-**Standard Library**: The Python build in library has many features such as data types, I/O, exceptions, functions, and classes. More on the standard library here: [Python Standard Library](https://docs.python.org/3/library/)
+- **Matplotlib**: A library used for data analyzing, and plotting numerical values on all sorts of graphs. Heavily used in data analysis and data science
+- **Pandas**: A library that provides many useful functions for data analysis and data science. Can put data into many different types of data structures and be used for analysis. Essential for data science and analysis
+- **Requests**: Used to send HTTP requests, add headers, and form data using Python code
+- **NumPy**: Has advanced math functions used for scientific computing
+- **BeautifulSoup**: Used to scrape data from XML and HTML files
+- **PyGame**: A simple game library that can be used to create small video games using Python
 
 ---
 
@@ -86,3 +97,4 @@ Python features a massive collection of data types, data structures, and librari
 ### References
 
 [Python Data Types](https://www.digitalocean.com/community/tutorials/python-data-types)
+[Python Data Structures](https://www.geeksforgeeks.org/inbuilt-data-structures-python/)
