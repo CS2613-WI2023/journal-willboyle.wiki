@@ -10,6 +10,9 @@ Example of simple python function. Note the use of whitespace rather than curly 
 def myFunction():
     print('hello')
 ```
+
+To print 
+
 ---
 
 ## Data Structures and Libraries
