@@ -2,9 +2,7 @@
 
 As Python was originally created with the design philosophy of emphasizing code readability, it provides users with a simple syntax. The syntax is really simple and easy-to-learn.
 
-Examples of simple python code:
-
-`print('hello world!')`
+Example of simple python function. Note the use of whitespace rather than curly braces
 
 ```
 def myFunction():
