@@ -4,6 +4,16 @@ As Python was originally created with the design philosophy of emphasizing code 
 
 An example of this is the use of indentation (or "whitespace"), rather than curly braces, which are commonly used in other programming languages.
 
+Python variables can be declared and assigned using minimal keywords. Additionally, there is no need to specify a variables data type when declaring. See the example below. 
+
+```
+my_number = 0
+my_name = "William"
+my_last_name = 'Boyle'
+```
+Note: Python strings can be defined using either `''` or `""`
+
+
 The example below shows how to write a simple python function. Note the use of whitespace rather than curly braces
 
 ```
