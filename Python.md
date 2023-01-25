@@ -64,7 +64,14 @@ Python features a massive collection of data types, data structures, and librari
 - **str**: used to represent strings
 
 #### Sequence Types
-- **list**: similar to arrays found in other languages, but can store multiple different data types within it.
+- **list**: similar to arrays found in other languages, but can store multiple different data types within it. Uses `[]` to surround data and `,` to seperate data within it.
+- **tuple**: similar to a list, but is immutable. This means that the data within the tuple cannot be changed once it's created. Uses `()` and `,`
+
+#### Mapping Types
+- **dict**: unordered sequence of data using the key-value pair form. Similar to maps and hash tables in other languages. Uses `{key1:value1, key2:value2}` form 
+
+#### Boolean types
+- **bool**: standard boolean type, just like in other languages. True and False must be capitalized
 
 ---
 
