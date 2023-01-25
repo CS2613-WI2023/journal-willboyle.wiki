@@ -1,1 +1,13 @@
-This is a test description for Python
+## Syntax and Semantics
+
+--
+
+## Data Structures and Libraries
+
+--
+
+## Supported Paradigms
+
+--
+
+## Under the Hood
