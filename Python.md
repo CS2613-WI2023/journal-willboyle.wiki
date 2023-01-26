@@ -90,6 +90,56 @@ A list of more Python libraries can be found [here](https://data-flair.training/
 
 ## Supported Paradigms
 
+Python is a strongly typed language. This means that variables that are declared in Python have a type, and this type matters when performing operations on said variable.
+
+Python is also a dynamically typed language. This means that Python variable types are determined at runtime, rather than at compile time.
+
+Python also supports the following programming paradigms:
+- imperative
+- functional
+- procedural
+- object-oriented
+
+In regards to object oriented programming, Python also supports polymorphism, inheritence, and multiple inheritence, making it a powerful language for object oriented programming.
+
+Python is neither pass by reference nor pass by value, but it uses it's own convention called "Pass by Object Reference". Simply put, if an immutable object such as whole numbers, strings, or tuples get passed into a function, it acts like "Pass by Value". However, if a mutable object such as a list is passed to a function, it acts like "Pass by Reference".
+
+Example of a scenario similar to pass by value
+```
+string = "Will"
+ 
+ 
+def test(string):
+     
+    string = "William Boyle"
+    print("Inside the Function:", string)
+     
+test(string)
+print("Outside the Function:", string)
+```
+Output
+```
+Inside the Function: William Boyle
+Outside the Function: Will
+```
+
+Below is an example of a scenario similar to pass by reference
+```
+def add_to_list(example_list):
+    example_list.append(10)
+    print("Inside the Function", example_list)
+ 
+test_list = [1,2,3,4]
+ 
+add_more(mylist)
+print("Outside the Function:", test_list)
+```
+Output
+```
+Inside the Function: [1,2,3,4,10]
+Outside the Function: [1,2,3,4,10]
+```
+Note: since the list is a mutable object, it was treated like a pass by reference, and its contents in and outside the function were modified.
 ---
 
 ## Under the Hood
@@ -100,3 +150,5 @@ A list of more Python libraries can be found [here](https://data-flair.training/
 
 [Python Data Types](https://www.digitalocean.com/community/tutorials/python-data-types)
 [Python Data Structures](https://www.geeksforgeeks.org/inbuilt-data-structures-python/)
+[Supported Paradigms](https://opensource.com/article/19/10/python-programming-paradigms#:~:text=Python%20supports%20four%20main%20programming,procedural%2C%20and%20object%2Doriented.)
+[Pass By Reference vs Value](https://www.geeksforgeeks.org/pass-by-reference-vs-value-in-python/)
