@@ -152,11 +152,13 @@ Python source code is converted into bytecode, which is then executed by the Pyt
 Memory management is handled automatically by Python. This makes it simple for developers as they do not need to worry about managing memory themselves. However, this means that developers do not have complete control over memory that other programming languages have such as C and C++.
 
 Since Python was primarly written in C, it provides native support for interfacing with C applications. Furthermore, Python also has additional ways where developers can interface with other languages such as Java, C++, Go, Rust, etc.
+
 ---
 
-### References
+## References
 
-[Python Data Types](https://www.digitalocean.com/community/tutorials/python-data-types)
+[Python Data Types]
+(https://www.digitalocean.com/community/tutorials/python-data-types)
 [Python Data Structures](https://www.geeksforgeeks.org/inbuilt-data-structures-python/)
 [Supported Paradigms](https://opensource.com/article/19/10/python-programming-paradigms#:~:text=Python%20supports%20four%20main%20programming,procedural%2C%20and%20object%2Doriented.)
 [Pass By Reference vs Value](https://www.geeksforgeeks.org/pass-by-reference-vs-value-in-python/)
