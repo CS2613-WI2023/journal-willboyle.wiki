@@ -139,7 +139,8 @@ Output
 Inside the Function: [1,2,3,4,10]
 Outside the Function: [1,2,3,4,10]
 ```
-Note: since the list is a mutable object, it was treated like a pass by reference, and its contents in and outside the function were modified.
+- Note: since the list is a mutable object, it was treated like a pass by reference, and its contents in and outside the function were modified.
+
 ---
 
 ## Under the Hood
