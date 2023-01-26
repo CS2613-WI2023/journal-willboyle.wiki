@@ -162,7 +162,11 @@ Since Python was primarly written in C, it provides native support for interfaci
 [Python Data Structures](https://www.geeksforgeeks.org/inbuilt-data-structures-python/)
 
 [Supported Paradigms](https://opensource.com/article/19/10/python-programming-paradigms#:~:text=Python%20supports%20four%20main%20programming,procedural%2C%20and%20object%2Doriented.)
+
 [Pass By Reference vs Value](https://www.geeksforgeeks.org/pass-by-reference-vs-value-in-python/)
+
 [How Python is Interpreted](https://www.sciencedirect.com/topics/computer-science/interpreted-language#:~:text=Python%20is%20an%20interpreted%20language,like%20code%20for%20these%20languages.)
+
 [Memory Management in Python](https://www.honeybadger.io/blog/memory-management-in-python/#:~:text=The%20programmer%20has%20to%20manually,allocation%20and%20deallocation%20of%20memory.)
+
 [Python Interfacing with Other Languages](https://www.appventurez.com/blog/python-integrations#:~:text=How%20Does%20Python%20Integrate%20With%20Other%20Technologies%3F,is%20its%20%E2%80%9Cglue%20language%E2%80%9D.)
