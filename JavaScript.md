@@ -98,9 +98,58 @@ Below is a list of a few libraries provided by JavaScript
 - **lodash**: A utility library that provides several functions that can be used to work with arrays, objects, strings, and other data types
 - **Moment.js**: A library for working with dates and times in JavaScript
 
+A more comprehensive list of JavaScript libraries can be found [here](https://www.javascripting.com/)
+
+## Supported Paradigms
+JavaScript is a multi-paradigm programming language that supports object-oriented, functional, procedural, and prototypal programming.
+
+**Object-Oriented Programming**: JavaScript supports OOP principles such as classes, objects, inheritance, and encapsulation. Classes can be created using the `class` and `constructor` keywords. Inheritance can be done using the keyword `extends`.
+
+**Functional Programming**: JavaScript supports functional programming principles such as higher-order functions, immutability, and pure functions.
+
+**Procedural Programming**: JavaScript supports the procedual programming paradigm by allowing you to defina and execute functions that perform specific tasks.
+
+**Event-Driven Programming**: JavaScript supports event-driven programming by having code that is executed in response to user actions such as clicking a button or submitting a form.
+
+**Asynchronous Programming**: As previously mentioned, JavaScript supports asynchronous programming by allowing you to execute code without blocking the main thread. Again, this is important for web applications that need to handle multiple tasks, while keeping the page responsive.
+
+JavaScript uses dynamic typing, where its interpreter assigns the variables a type at runtime based on the variable's type at the time. 
+
+JavaScript is always pass-by-value.
+
+## Under The Hood
+
+JavaScript is a scripting language that has an interpreter. Therefore, JavaScript has no compilation step, similar to how Python is interpreted. 
+
+Since JavaScript is a high-level programming language, it has automatic memory allocation. With this comes a **garbage collector** that will automatically de-allocate memory when no longer needed. However, due to this there is no manual access to memory.
+
+JavaScript seamlessly integrates with other programming languages. This is because JavaScript is used with other programming languages when developing web applications. For example, many web applications will use JavaScript on the front-end and Python as a backend language. JavaScript seamlessly integrates with many other backend languages to create full-stack web applications.
+
+JavaScript can interact with hardware using NodeJS to control embedded systems and other low level hardware. However, because JavaScript is mainly used for high level programming, it will not be as good as low-level languages like C because of limitations such as automatic memory allocation.
+
 ## References
 [JavaScript Variables](https://www.w3schools.com/js/js_syntax.asp)
+
 [JavaScript Functions](https://www.w3schools.com/js/js_functions.asp)
+
 [JavaScript Objects](https://www.w3schools.com/js/js_objects.asp)
+
 [Asynchronous Programming](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
+
 [JavaScript Data Structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+
+[JavaScript Libraries](https://www.javascripting.com/)
+
+[Supported Paradigms](https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31#:~:text=Javascript%20is%20a%20multi%2Dparadigm,%2C%20procedural%2C%20and%20prototypal%20programming.)
+
+[More Supported Paradigms](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
+
+[JavaScript Scripting](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
+
+[JavaScript Compilation](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=In%20contrast%2C%20JavaScript%20has%20no,it%20is%20about%20to%20run.)
+
+[JavaScript Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+[JavaScript Interfacing](https://codeinstitute.net/global/blog/advantages-of-javascript/#:~:text=other%20coding%20languages.-,Interoperability,computer%20language%20can%20incorporate%20it.)
+
+[JavaScript Hardware](https://livebook.manning.com/book/javascript-on-things/chapter-1/#:~:text=There%20are%20several%20ways%20JavaScript,a%20messaging%20protocol%20(API).)
