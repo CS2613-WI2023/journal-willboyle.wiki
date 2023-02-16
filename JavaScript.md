@@ -89,9 +89,6 @@ Below are examples of a couple of JavaScripts powerful data structures
 | Objects        | const myObj = {   prop: val }                     | Used to store data in key-value pairs           |
 | Sets           | const mySet = new Set(["a","b"]);                 | Used to store unique values. Can be iterated.   |
 | Maps           | const map1 = new Map(); map1.set('key', 'value'); | Used to store key-value pairs. Can be iterated. |
-| BigInt         |                                                   |                                                 |
-| String         |                                                   |                                                 |
-| Symbol         |                                                   |                                                 |
 
 ## References
 [JavaScript Variables](https://www.w3schools.com/js/js_syntax.asp)
