@@ -85,10 +85,18 @@ Below are examples of different data types in JavaScript, alongside their return
 Below are examples of a couple of JavaScripts powerful data structures
 | Data Structure | Syntax                                            | Use Case                                        |
 |----------------|---------------------------------------------------|-------------------------------------------------|
-| Arrays         | ['Value1', 'Value2']                              | Used to store collections of Data               |
+| Arrays         | const myArr = ['Value1', 'Value2']                | Used to store collections of Data               |
 | Objects        | const myObj = {   prop: val }                     | Used to store data in key-value pairs           |
 | Sets           | const mySet = new Set(["a","b"]);                 | Used to store unique values. Can be iterated.   |
 | Maps           | const map1 = new Map(); map1.set('key', 'value'); | Used to store key-value pairs. Can be iterated. |
+
+### Libraries
+Below is a list of a few libraries provided by JavaScript
+- **Promises**: A library that makes it easier to work with asynchronous code
+- **jQuery**: A popular library that simplifies the process of woking on the Document Object Model in JavaScript
+- **React**: A very popular library for building user interfaces
+- **lodash**: A utility library that provides several functions that can be used to work with arrays, objects, strings, and other data types
+- **Moment.js**: A library for working with dates and times in JavaScript
 
 ## References
 [JavaScript Variables](https://www.w3schools.com/js/js_syntax.asp)
