@@ -42,7 +42,82 @@ To define functions, use the syntax below
    ;function body
 )
 ```
+Functions can be called/executed using the following syntax:
+```racket
+(myFunc 2 5)
+```
+
+#### Useful Feature: Multilingual Offerings
+Racket supports multiple human languages, which makes it unique amongst the programming language world. This makes the language accessible to people worldwide. Below is an exerpt from the Racket website showcases the diverse language support.
+
+```racket
+#lang racket/gui
+
+([define](http://docs.racket-lang.org/reference/define.html#(form._((lib._racket/private/base..rkt)._define))) my-language 'English)
+
+([define](http://docs.racket-lang.org/reference/define.html#(form._((lib._racket/private/base..rkt)._define))) translations
+  #hash([Chinese . "你好 世界"]
+        [English . "Hello world"]
+        [French . "Bonjour le monde"]
+        [German . "Hallo Welt"]
+        [Greek . "Γειά σου, κόσμε"]
+        [Portuguese . "Olá mundo"]
+        [Spanish . "Hola mundo"]
+        [Thai . "สวัสดีชาวโลก"]
+        [Turkish . "Merhaba Dünya"]))
+```
+
+## Data Structures and Libraries
+Racket has a large collection of data types and data structures, alongside a decent amount of libraries (primarily built-in)
+
+### Data Types
+Below is a list of data types provided by Racket:
+| Data Types         |
+|--------------------|
+| Booleans           |
+| Numbers            |
+| Characters         |
+| Strings            |
+| Bytes              |
+| Symbols            |
+| Keywords           |
+| Pairs and Lists    |
+| Vectors            |
+| Hash Tables        |
+| Boxes              |
+| Void and Undefined |
+
+### Data Structures
+Racket features the following data structures:
+
+| Data Structure   |
+|------------------|
+| Pair             |
+| List             |
+| Hash Table       |
+| Association List |
+| Vector           |
+| Structure Type   |
+
+Additionally, Racket features some more complex data structures using its own `DATA` library:
+
+| Data Structure                  |
+|---------------------------------|
+| Imperative Queues               |
+| Growable Vectors                |
+| Orders and Ordered Dictionaries |
+| Splay Trees                     |
+| Skip Lists                      |
+| Interval Maps                   |
+| Binary Heaps                    |
+| Integer Sets                    |
+| Bit Vectors                     |
+| Union-Find                      |
+| Enumerations                    |
 
 ## References
 
 [Racket Documentation](https://racket-lang.org/)
+[Learn X in Y](https://learnxinyminutes.com/docs/racket/)
+[Racket Data Types](https://docs.racket-lang.org/guide/datatypes.html)
+[Additional Data Structures](https://docs.racket-lang.org/data/index.html)
