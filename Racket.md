@@ -115,6 +115,15 @@ Additionally, Racket features some more complex data structures using its own `D
 | Union-Find                      |
 | Enumerations                    |
 
+### Libraries
+Racket primarily relies on its built-in standard Racket library, however it features a couple more libraries that can make the language more powerful:
+- racket/draw: for basic drawing capabilities
+- racket/gui: for basic GUI widgets such as windows and buttons
+- pict: used for creading slide presentations with slideshow
+- sgl: provides OpenGL for 3D graphics
+
+Racket also has the **Racket Foreign Interface** that describes tools for using Racket to access libraries used by other C programs
+
 ## References
 
 [Racket Documentation](https://racket-lang.org/)
