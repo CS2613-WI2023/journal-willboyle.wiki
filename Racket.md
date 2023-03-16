@@ -124,9 +124,30 @@ Racket primarily relies on its built-in standard Racket library, however it feat
 
 Racket also has the **Racket Foreign Interface** that describes tools for using Racket to access libraries used by other C programs
 
+## Supported Paradigms
+Since Racket is a general purpose programming language, it supports multiple programming paradigms. Of this includes object-oriented, functional, and imperative, just to name a few.
+
+- **Object-Oriented**: Racket supports OOP principles such as classes, objects, inheritance, overriding, augmenting, and interaces.
+
+- **Functional Programming**: Racket supports functional programming by providing users the ability to create and use functions extensively
+
+- **Imperative Programming**: Racket supports imperative programming by having functions such as `(set!)` and data types with mutable values (such as mutable pairs and vectors)
+
+Racket is a dynamically typed (but also strongly typed) programming language. Because it is dynamically typed, racket assigns the variables its type at runtime.
+
+## Under The Hood
+Racket is a compiled programming language. This means that rather than the code being run by an interpreter (such as JavaScript and Python), Racket is compiled into machine code before this is executed. This is done in the following two steps:
+1. Code is compiled into bytecode form
+2. When the code is run, it gets re-compiled into machine code and is then executed
+
+By default, Racket has no manual memory allocation as it uses a garbage collector that will automatically de-allocate dynamically allocated memory. However, if a user wants to manually control memory, a version of Racket ([Racket BC](https://docs.racket-lang.org/inside/overview.html)) that works with C's `malloc` functions.
+
+As previously mentioned, Racket has good integration with the C programming language. On top of this, Racket can also integrate with other programming languages, such as Java (using ProfessorJ), RacketScript (Racket with a JavaScipt compiler), and Hackett.
+
 ## References
 
 [Racket Documentation](https://racket-lang.org/)
 [Learn X in Y](https://learnxinyminutes.com/docs/racket/)
 [Racket Data Types](https://docs.racket-lang.org/guide/datatypes.html)
 [Additional Data Structures](https://docs.racket-lang.org/data/index.html)
+[Dynamically Typed](https://www.classes.cs.uchicago.edu/archive/2014/fall/15100-1/guide.html#:~:text=Racket%20is%20a%20dynamically%20typed,a%20function%20for%20squaring%20numbers.)
