@@ -130,6 +130,7 @@ Matlab uses an automatic memory allocation and deallocation system that is optim
 Matlab also supports multi-threading, which allows Matlab code to take advantage of multiple processors and cores. The multi-threading system is used to parallelize operations such as matrix multiplication and other computationally intensive tasks.
 
 Matlab also provides a wide range of built-in functions and libraries for numerical computing, data analysis, signal processing, and visualization. Many of these functions are implemented and integrated with C or C++. This integration with C and C++ provides high-performance implementations for common operations. 
+
 ---
 ### Sources
 [Matlab Strings](https://www.mathworks.com/help/matlab/characters-and-strings.html)
